@@ -1,0 +1,128 @@
+{
+    "Loading": "/TSlash | Портфолио",
+
+    "warning_header": "О, нет...",
+    "warning_description": "К сожалению, приложение не поддерживает Ваше разрешение экрана, оно может вызывать визуальные баги внутри приложения.",
+    "warning_button": "Всё равно продолжить",
+
+    "modal_svgError": "Пожалуйста, используйте только .svg файлы!",
+    "modal_nameError": "Вы не заполнили поле 'Название'!",
+    "modal_statusError": "Вы не выбрали статус",
+    "modal_urlError": "Вы не заполнили поле 'URL'!",
+    "modal_frameworksError": "Вы не заполнили поле 'Frameworks'!",
+    "modal_logoError": "Вы не выбрали логотип!",
+    "modal_connectionError": "Отсутствует соединение с интернетом",
+    "modal_header": "Добавьте новую работу",
+    "modal_namePlaceholder": "Название",
+    "modal_statusPlaceholder": "Статус",
+    "modal_urlPlaceholder": "URL",
+    "modal_frameworkPlaceholder": "Фреймворки",
+    "modal_logoText": "Логотип",
+    "modal_pickedFile": "Выбран файл: ",
+    "modal_buttonContent": "Добавить",
+    "modal_active": "Активный",
+    "modal_done": "Завершено",
+    "modal_inDevelopment": "В Разработке",
+
+    "confirmation_header": "Вы уверены?",
+    "confirmation_description": "После удаления работы Вы больше не сможете вернуть ее обратно. Удалить работу?",
+    "confirmation_cancel": "Отменить",
+    "confirmation_delete": "Удалить",
+
+    "update_header": "Редактирование работы",
+    "update_button": "Обновить",
+
+    "firebase_creatingTimestamp": "Запоминаю день...",
+    "firebase_loading:": "Подождите пожалуйста...",
+
+    "language": "Русский",
+
+    "scroll_arrow": "Листайте Вниз",
+
+    "swipe_arrow": "Листайте",
+
+    "menu": "Меню",
+    "home": "Главная",
+
+    "cards": "Карточек",
+
+    "navbar_branding": "Брендинг",
+    "navbar_contacts": "Контакты",
+
+    "backHeader": "Назад",
+
+    "owner_login": "Войти как владелец",
+    "owner_confirmed": "Вход подтвержден",
+    "owner_email_sended": "Мы отправили ссылку для входа на электронную почту владельца. Теперь Вы можете закрыть эту страницу",
+
+    "indicator_welcome": "Привет",
+    "indicator_about_me": "Обо мне",
+    "indicator_my_skills": "Мои умения",
+    "indicator_my_works": "Мои работы",
+    "indicator_contacts": "Контакты",
+
+    "welcome_description": "Мы делаем Ваши желания реальными",
+    "welcome_button": "Поболтаем?",
+
+    "about_me_predescription": "Обо мне",
+    "about_me_greetings": "Привет! Я TSlash.",
+    "about_me_description": "Или просто зовите меня Тарас, я Front-End/BackEnd разработчик и цифровой UI/UX дизайнер. Давайте работать вместе.",
+    "about_me_button": "Контакты",
+
+    "my_skills_predescription": "Мои умения",
+    "my_skills_header": "Что я могу?",
+    "my_skills_hard_card_description": "Это навыки, которые работодатель может проверить, например, знание программирования или иностранного языка.",
+    "my_skills_soft_card_description": "Они обычно представляют собой навыки межличностного общения, которые позволяют людям хорошо работать с другими.",
+    "my_skills_card_type": "Тип",
+    "my_skills_card_button": "Взглянуть",
+
+    "my_works_counter_description_fl": "Работ сделано",
+    "my_works_counter_description_sl": "Здесь находятся все мои работы",
+    "my_works_type": "Тип",
+
+    "contacts_predescription": "Остаёмся на связи",
+    "contacts_header": "Свяжитесь со мной",
+    "contacts_description": "Пусть это будет началом чего-то нового, уникального, выдающегося и единственного в своем роде. Мы воплотим любую идею в вашей голове в реальность. Давайте узнаем друг друга!",
+    "contacts_socials_header": "Соц. сети",
+    "contacts_messangers_header": "Мессенджеры",
+    "contacts_emails_header": "Почта",
+
+    "egg": "",
+
+    "branding_first_header": "Брендинг",
+    "branding_first_sectionName": "Типография",
+    "branding_first_primaryFont": "Основной",
+    "branding_first_secondaryFont": "Вторичный",
+    "branding_first_weight": "Толщина",
+    "branding_first_fontFProperties": "Обычный, Средний, Жирный",
+    "branding_first_fontSProperties": "Тонкий, Жирный",
+
+    "branding_second_header": "Цвета",
+    "branding_second_mainPalette": "Основная палитра",
+    "branding_second_gradientPalette": "Градиентная палитра",
+
+    "branding_third_header": "Логотип и шаблон",
+    "branding_third_Fsection": "Исходники логотипа",
+    "branding_third_Ssection": "Исходники шаблона",
+    "branding_third_Tsection": "Исходники Веб-Приложения",
+
+    "modal_addYour": "Добавьте Ваш",
+    "cards_add": "Добавить умение +",
+    "cards_learned": "Выучили что-то новое?",
+    "hardskills_markup": "Язык Гипертекстовой Разметки",
+    "hardskills_styling": "Язык Описания Внешнего Вида",
+    "hardskills_programming": "Язык Программирования",
+    "hardskills_progPlatform": "JS Окружение",
+    "hardskills_jsLib": "JS Библиотека",
+    "hardskills_framework": "Фреймворк",
+    "hardskills_cloud": "Облачная база",
+    "hardskills_verControl": "Система Контроля Версий",
+    "hardskills_IDE": "Среда Разработки",
+    "hardskills_desUtilities": "Утилиты Дизайна",
+
+    "softskills_communication": "Коммуникации",
+    "softskill_managment": "Менеджмент",
+
+    "404_desc": "Упс... Мы не смогли найти эту страницу",
+    "404_button": "На главную"
+}
