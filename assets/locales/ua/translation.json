@@ -64,6 +64,10 @@
     "welcome_description": "Ми робимо Ваші бажання реальними",
     "welcome_button": "Поговоримо?",
 
+    "first_visit_header": "Привіт!",
+    "first_visit_text": "Це портфоліо застаріло і більше не підтримується, так як ця архітектура важко підтримується. Я працюю над новою версією, тому будь ласка, перевірте пізніше.",
+    "first_visit_button": "Зрозуміло",
+
     "about_me_predescription": "Про мене",
     "about_me_greetings": "Привіт! Я TSlash.",
     "about_me_description": "Або ж просто звіть мене Тарас, я Front-End/BackEnd розробник і цифровий UI/UX дизайнер. Давайте працювати разом.",

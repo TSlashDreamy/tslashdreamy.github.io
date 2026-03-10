@@ -64,6 +64,10 @@
     "welcome_description": "We make your wishes real",
     "welcome_button": "Let's talk",
 
+    "first_visit_header": "Hey there!",
+    "first_visit_text": "This portfolie is outdated and not maintained anymore as the codebase is hard to maintain. I'm working on a new version of it, so please check back later.",
+    "first_visit_button": "Got it",
+
     "about_me_predescription": "About me",
     "about_me_greetings": "Hi! I'm TSlash.",
     "about_me_description": "Or just call me Taras, I am Front-End/BackEnd developer and digital UI/UX designer. Let's work together.",
